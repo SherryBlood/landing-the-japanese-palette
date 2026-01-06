@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: $font-text;
+  color: $primary-color-dark-grey;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  transition: .3s;
+
+  body::-webkit-scrollbar,
+  .main-info-text::-webkit-scrollbar,
+  .modal::-webkit-scrollbar{
+    width: 12px;
+  }
+
+  body::-webkit-scrollbar-track,
+  .main-info-text::-webkit-scrollbar-track,
+  .modal::-webkit-scrollbar-track{
+    background-color: var(--scrollbar-track-color);
+    transition: .3s;
+  }
+  
+  body::-webkit-scrollbar-thumb,
+  .main-info-text::-webkit-scrollbar-thumb,
+  .modal::-webkit-scrollbar-thumb{
+    background-color: var(--scrollbar-thumb-color);
+    border-radius: 10px;
+    border: 2px solid var(--scrollbar-thumb-border);
+  }
+  
+  ::selection{
+    background-color: $primary-color-light-pink;
+    color: $primary-color-dark-grey;
+  }
+
+  .grid-container {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: repeat(7, auto);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: $font-headline;
+  }
+  
+  a{
+    line-height: 0;
+  }
+}
+
+body.dark-mode *{
+  color: $primary-color-light-grey;
+}
+
+html {
+  scroll-behavior: smooth;
+}

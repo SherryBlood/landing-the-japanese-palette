@@ -1,0 +1,39 @@
+.nav-section {
+  grid-column: 1;
+  grid-row: 3 / 7;
+  background-color: $primary-color-dark-grey;
+  padding: 20px;
+  color: $primary-color-light-grey;
+  text-align: center;
+  font-family: $font-text;
+  transition: 0.3s;
+
+  nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+
+  .li-nav-links {
+    list-style: none;
+    padding: 10px 20px;
+  }
+
+  .a-li-nav-links {
+    color: $primary-color-light-grey;
+    text-decoration: none;
+    padding: 0;
+    transition: 0.3s;
+  }
+
+  .a-li-nav-links:hover {
+    color: $primary-color-light-pink;
+  }
+}
+
+body.dark-mode .nav-section {
+  background-color: $secondary-color-dark-grey;
+}

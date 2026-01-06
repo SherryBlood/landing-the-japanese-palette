@@ -1,0 +1,62 @@
+.form-contact, 
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 10px;
+
+  .form-field {
+    position: relative;
+
+    .form-inp {
+      width: 300px;
+      padding: 8px;
+      border: 1px solid $primary-color-dark-grey;
+      background-color: transparent;
+      border-radius: 10px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .form-inp:focus {
+      border-color: $primary-color-light-pink;
+    }
+
+    .label-form-inp {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      color: $primary-color-dark-grey;
+      background-color: transparent;
+      padding: 0 5px;
+      transition: 0.2s;
+      pointer-events: none;
+    }
+
+    .form-inp:focus + .label-form-inp,
+    .form-inp:not(:placeholder-shown) + .label-form-inp {
+      top: -20px;
+      left: 5px;
+      font-size: 0.8em;
+      color: $primary-color-dark-grey;
+    }
+  }
+}
+
+body.dark-mode .form-contact,
+body.dark-mode .modal-form {
+  .form-inp {
+    border-color: $primary-color-light-grey;
+  }
+
+  .label-form-inp {
+    color: $primary-color-light-grey;
+  }
+
+  .form-inp:focus + .label-form-inp,
+  .form-inp:not(:placeholder-shown) + .label-form-inp {
+    color: $primary-color-light-grey;
+  }
+}

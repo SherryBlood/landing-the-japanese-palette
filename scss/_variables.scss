@@ -1,0 +1,20 @@
+$primary-color-dark-grey: #2e2e2e;
+$primary-color-light-grey: #f0f0f0;
+$primary-color-light-pink: #ff8ad6;
+$secondary-color-dark-grey: #121212;
+
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap");
+$font-text: "Montserrat", sans-serif;
+$font-headline: "Merriweather", serif;
+
+:root {
+  --scrollbar-track-color: #{$primary-color-light-grey};
+  --scrollbar-thumb-color: #{$primary-color-light-pink};
+  --scrollbar-thumb-border: #{$primary-color-light-grey};
+}
+
+body.dark-mode {
+  --scrollbar-track-color: #{$primary-color-dark-grey};
+  --scrollbar-thumb-border: #{$primary-color-dark-grey};
+}

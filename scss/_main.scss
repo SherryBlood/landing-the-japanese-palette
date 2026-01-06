@@ -1,0 +1,52 @@
+.main-info-section {
+  grid-column: 2 / 3;
+  grid-row: 3;
+  background-color: $primary-color-light-grey;
+  padding: 20px;
+  color: $primary-color-dark-grey;
+  font-family: $font-text;
+
+  .main-info-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: auto;
+    gap: 20px;
+
+    .main-info-text {
+      grid-column: 1;
+      text-align: left;
+      max-height: 300px;
+      overflow-x: hidden;
+
+      h2 {
+        font-size: 2em;
+        color: $primary-color-light-pink;
+        margin-bottom: 10px;
+      }
+
+      .main-p {
+        margin-bottom: 10px;
+      }
+    }
+
+    .main-info-img {
+      grid-column: 2;
+
+      .main-img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 10px;
+      }
+
+      .main-img:hover {
+        transform: scale(1.05);
+        transition: .3s;
+      }
+    }
+  }
+}
+
+body.dark-mode .main-info-section {
+  background-color: $primary-color-dark-grey;
+}

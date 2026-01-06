@@ -1,0 +1,29 @@
+.btn {
+  background-color: transparent;
+  color: $primary-color-dark-grey;
+  border: 1px solid $primary-color-dark-grey;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    color: $primary-color-light-pink;
+    border-color: $primary-color-light-pink;
+  }
+}
+
+.take-order-btn{
+  color: $primary-color-light-grey;
+  border-color: $primary-color-light-grey;
+}
+
+body.dark-mode .btn {
+  color: $primary-color-light-grey;
+  border-color: $primary-color-light-grey;
+
+  &:hover {
+    color: $primary-color-light-pink;
+    border-color: $primary-color-light-pink;
+  }
+}

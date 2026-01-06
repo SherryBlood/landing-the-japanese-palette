@@ -1,0 +1,41 @@
+.icon-chopsticks {
+  display: inline-block;
+  width: 3em;
+  height: 3em;
+  stroke-width: 0;
+  fill: $primary-color-light-pink;
+  background-color: transparent;
+}
+
+.icon-instagram,
+.icon-facebook {
+  display: inline-block;
+  width: 3em;
+  height: 3em;
+  stroke-width: 0;
+  fill: $primary-color-dark-grey;
+  background-color: transparent;
+  transition: 0.3s;
+}
+
+.icon-footer{
+  width: 1.5em;
+  height: 1.5em;
+  fill: $primary-color-light-grey;
+}
+
+.icon-chopsticks:hover {
+  filter:
+    drop-shadow(0 0 2px $primary-color-light-pink)
+    drop-shadow(0 0 8px $primary-color-light-pink);
+}
+
+.icon:hover,
+body.dark-mode .icon:hover {
+  fill: $primary-color-light-pink;
+}
+
+body.dark-mode .icon-instagram,
+body.dark-mode .icon-facebook {
+  fill: $primary-color-light-grey;
+}

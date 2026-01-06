@@ -1,0 +1,57 @@
+.dishes-section {
+  grid-column: 2 / 3;
+  grid-row: 5;
+  background-color: $primary-color-light-grey;
+  padding: 20px;
+  color: $primary-color-dark-grey;
+  font-family: $font-text;
+
+  h3 {
+    text-align: center;
+    font-size: 2.5em;
+    color: $primary-color-light-pink;
+    margin-bottom: 20px;
+  }
+
+  .dishes-container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 40px;
+
+    .dishes-element {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: left;
+      max-width: 200px;
+
+      .dishes-info-img {
+        .dish-img {
+          width: 200px;
+          height: 200px;
+          object-fit: cover;
+          border-radius: 10px;
+          transition: transform 0.3s;
+
+          &:hover {
+            transform: scale(1.05);
+          }
+        }
+      }
+      .dishes-info-text{
+        h4 {
+          font-size: 1.8em;
+          color: $primary-color-light-pink;
+          text-align: center;
+          margin-bottom: 10px;
+        }
+      }
+    }
+  }
+}
+
+body.dark-mode .dishes-section {
+  background-color: $primary-color-dark-grey;
+}

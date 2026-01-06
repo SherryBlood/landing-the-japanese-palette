@@ -1,0 +1,46 @@
+.footer-section {
+  grid-column: 1 / 3;
+  grid-row: 7;
+  background-color: $primary-color-dark-grey;
+  padding: 20px;
+  color: $primary-color-light-grey;
+  font-family: $font-text;
+
+  .footer-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 48px;
+
+    .footer-info {
+      display: flex;
+      flex-direction: column;
+
+      .footer-general {
+        color: $primary-color-light-pink;
+      }
+
+      .footer-link {
+        color: $primary-color-light-grey;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      .footer-link:hover {
+        color: $primary-color-light-pink;
+      }
+
+      .footer-privacy {
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+body.dark-mode .footer-section {
+  background-color: $secondary-color-dark-grey;
+}
+
+.footer-section * {
+  color: $primary-color-light-grey;
+}
